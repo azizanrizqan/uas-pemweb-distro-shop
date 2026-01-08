@@ -6,7 +6,7 @@
     <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1523398002811-999ca8dec234?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center opacity-30 grayscale mix-blend-luminosity"></div>
     <div class="relative max-w-screen-xl mx-auto px-4 py-32 sm:py-48 flex flex-col items-center text-center z-10">
         <h1 class="text-6xl md:text-9xl font-black text-white uppercase tracking-tighter mb-4 drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]">
-            Street<span class="text-transparent bg-clip-text bg-gradient-to-r from-neon to-white">Soul</span>
+            VORTEX<span class="text-transparent bg-clip-text bg-gradient-to-r from-neon to-white">SUPPLY</span>
         </h1>
         <p class="text-gray-300 text-lg md:text-2xl max-w-3xl mb-10 font-light tracking-wide">
             Defined by the streets. Worn by the bold. <br class="hidden md:block"> Limited drops for the urban aesthetic.
@@ -39,6 +39,13 @@
             @else
                 <div class="absolute inset-0 bg-gradient-to-br from-gray-800 to-black z-10 opacity-50"></div>
             @endif
+
+            <!-- Favorite Toggle -->
+            <button data-fav-id="{{ $p->id }}"
+                    onclick="toggleFavorite({{ $p->id }}, '{{ $p->name }}', {{ $p->price }}, '{{ $p->image ? asset('storage/'.$p->image) : '' }}')" 
+                    class="absolute top-4 right-4 z-20 p-2 bg-black/50 text-white hover:text-neon transition rounded-full opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 duration-300">
+                <svg class="w-5 h-5 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+            </button>
 
             <!-- Quick Action Overlay -->
             <div class="absolute inset-x-0 bottom-0 p-4 translate-y-full group-hover:translate-y-0 transition duration-300 z-20 bg-gradient-to-t from-black to-transparent pt-12">

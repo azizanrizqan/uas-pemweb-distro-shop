@@ -33,7 +33,7 @@
     <!-- SIDEBAR -->
     <aside class="w-64 bg-cardbg border-r border-gray-800 flex flex-col hidden md:flex">
         <div class="h-20 flex items-center px-8 border-b border-gray-800">
-            <h1 class="text-2xl font-black italic text-white tracking-widest uppercase">Distro<span class="text-neon">.</span></h1>
+            <h1 class="text-2xl font-black italic text-white tracking-widest uppercase">VORTEX<span class="text-neon">.</span></h1>
         </div>
         
         <nav class="flex-1 px-4 py-6 space-y-2">

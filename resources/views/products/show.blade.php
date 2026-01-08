@@ -35,7 +35,7 @@
                 <p>{{ $product->description ?? 'Description not available for this exclusive item. Limited stock.' }}</p>
             </div>
 
-            <div class="flex gap-4">
+            <div class="flex gap-4 items-center">
                 @if(!Auth::check() || (Auth::check() && Auth::user()->role !== 'admin'))
                 <button onclick="addToCart({{ $product->id }}, '{{ $product->name }}', {{ $product->price }}, '{{ $product->image ? asset('storage/'.$product->image) : '' }}')" 
                         class="flex-1 bg-white text-black font-black uppercase tracking-widest py-4 hover:bg-neon transition transform hover:-translate-y-1 shadow-lg">
@@ -46,8 +46,11 @@
                     Admin View Only
                 </div>
                 @endif
-                <button class="px-6 border border-gray-600 text-white hover:border-white hover:bg-gray-800 transition">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                
+                <button data-fav-id="{{ $product->id }}"
+                        onclick="toggleFavorite({{ $product->id }}, '{{ $product->name }}', {{ $product->price }}, '{{ $product->image ? asset('storage/'.$product->image) : '' }}')" 
+                        class="p-4 border border-gray-800 text-white hover:text-neon hover:border-neon transition transform hover:-translate-y-1 flex items-center justify-center">
+                    <svg class="w-6 h-6 transition-colors duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
                 </button>
             </div>
             
