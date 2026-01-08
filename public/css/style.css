@@ -1,0 +1,74 @@
+body {
+  background-color: #FFF7F2;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid #eee;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* BUTTON */
+.btn-primary,
+.btn-success {
+  background-color: #FF7A5C;
+  border-color: #FF7A5C;
+}
+
+.btn-primary:hover,
+.btn-success:hover {
+  background-color: #ff6443;
+  border-color: #ff6443;
+}
+
+.btn-outline-primary {
+  color: #FF7A5C;
+  border-color: #FF7A5C;
+}
+
+.btn-outline-primary:hover {
+  background-color: #FF7A5C;
+  color: #fff;
+}
+
+/* CARD */
+.card {
+  border-radius: 16px;
+  border: none;
+}
+
+.card img,
+.card .img-placeholder {
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+/* PRODUCT TITLE */
+.product-title {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+/* PRICE */
+.price {
+  color: #FF7A5C;
+  font-weight: 700;
+}
+
+/* FORM */
+.form-control {
+  border-radius: 12px;
+}
+
+/* TABLE */
+.table {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+}
